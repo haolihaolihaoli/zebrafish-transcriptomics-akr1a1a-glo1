@@ -1,0 +1,15 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.RDS
+.Renviron
+
+results/
+*.pdf
+*.png
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.RData
